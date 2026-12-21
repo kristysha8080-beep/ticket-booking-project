@@ -1,0 +1,11 @@
+# Сервер
+bin/
+obj/
+.vs/
+
+# Клиент
+node_modules/
+dist/
+
+# Прочее
+.env
